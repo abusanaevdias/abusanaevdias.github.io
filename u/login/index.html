@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; form-action 'none'; connect-src 'none'; base-uri 'none'">
+  <title>Sign In | TOEFL iBT®</title>
+  <link rel="icon" href="/assets/af55dfe26.svg">
+  <link rel="stylesheet" href="/assets/a87ee945a.css">
+  <script src="/assets/aebe1d252.js"></script>
+  <script src="/assets/a89af2bcc.js"></script>
+  <script type="module" src="/assets/ad98026a9.js"></script>
+</head>
+<body data-page="login">
+<header id="header"></header>
+<main class="login">
+  <h1>Sign In</h1>
+  <form id="signin-form" autocomplete="off" novalidate>
+    <p role="alert" id="ulp-prompt-error" hidden></p>
+    <label for="username">Email Address <span>*</span></label>
+    <input id="username" type="email" autocomplete="off" readonly required>
+    <label for="password">Password <span>*</span></label>
+    <input id="password" type="password" autocomplete="off" required aria-describedby="notice">
+    <div class="between">
+      <button class="link" id="toggle" type="button" aria-pressed="false" aria-controls="password">Show password</button>
+    </div>
+    <button class="primary" id="signin" type="submit">Sign In</button>
+  </form>
+  <div class="recovery">
+    <p>Don’t have an account? <button class="link" data-open="create">Create account</button></p>
+    <div class="between">
+      <button class="link" data-open="restore">Forgot Password?</button>
+      <button class="link" data-open="restore">Forgot Username?</button>
+    </div>
+  </div>
+</main>
+</body>
+</html>

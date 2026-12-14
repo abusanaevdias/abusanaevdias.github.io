@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; form-action 'none'; connect-src 'none'; base-uri 'none'">
+  <title>My Profile | TOEFL iBT®</title>
+  <link rel="icon" href="/assets/af55dfe26.svg">
+  <link rel="stylesheet" href="/assets/a87ee945a.css">
+  <script src="/assets/aebe1d252.js"></script>
+  <script src="/assets/a89af2bcc.js"></script>
+  <script type="module" src="/assets/ad98026a9.js"></script>
+</head>
+<body data-page="profile" data-guard="1">
+<header id="header"></header>
+<main class="section-page">
+  <a href="/portal/" class="back">My TOEFL Home</a>
+  <h1>Profile Information &amp; Preferences</h1>
+  <form id="profileForm" autocomplete="off">
+    <section class="panel">
+      <h2>Edit Profile</h2>
+      <p>Your name must match the ID you show when taking the test.</p>
+      <div class="form-grid">
+        <div class="field"><label for="etsId">ETS ID</label>
+        <input type="text" id="etsId" required readonly></div>
+        <div class="field"><label for="email">Email Address</label>
+        <input type="email" id="email" required readonly></div>
+        <div class="field"><label for="gender">Gender</label>
+        <select id="gender" name="dwfrm_profileInformationPreference_personalInformation_gender" required></select></div>
+        <div class="field"><label for="firstname">First / Given Name</label>
+        <input type="text" id="firstname" name="dwfrm_profileInformationPreference_profile_customer_firstname" required></div>
+        <div class="field"><label for="middleName">Middle Name (Optional)</label>
+        <input type="text" id="middleName" name="dwfrm_profileInformationPreference_personalInformation_middleName"></div>
+        <div class="field"><label for="lastname">Last / Family Name</label>
+        <input type="text" id="lastname" name="dwfrm_profileInformationPreference_profile_customer_lastname" required></div>
+        <fieldset class="dob">
+          <legend>Date of Birth</legend>
+          <select id="birthDate" name="dwfrm_profileInformationPreference_dateOfBirth_birthDate" aria-label="Day" required></select>
+          <select id="birthMonth" name="dwfrm_profileInformationPreference_dateOfBirth_birthMonth" aria-label="Month" required></select>
+          <select id="birthYear" name="dwfrm_profileInformationPreference_dateOfBirth_birthYear" aria-label="Year" required></select>
+        </fieldset>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Address</h2>
+      <div class="form-grid">
+        <div class="field"><label for="country">Country</label>
+        <select id="country" name="dwfrm_profileInformationPreference_address_country" required></select></div>
+        <div class="field"><label for="address1">Street Address</label>
+        <input type="text" id="address1" name="dwfrm_profileInformationPreference_address_address1" required></div>
+        <div class="field"><label for="address2">Street Address 2 (Optional)</label>
+        <input type="text" id="address2" name="dwfrm_profileInformationPreference_address_address2"></div>
+        <div class="field"><label for="city">City</label>
+        <input type="text" id="city" name="dwfrm_profileInformationPreference_address_city" required></div>
+        <div class="field"><label for="state">State/Province/Territory</label>
+        <input type="text" id="state" name="dwfrm_profileInformationPreference_address_states_stateCode" required></div>
+        <div class="field"><label for="zipCode">Postal Code</label>
+        <input type="text" id="zipCode" name="dwfrm_profileInformationPreference_address_postalCode" required></div>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Additional Information</h2>
+      <div class="form-grid">
+        <div class="field"><label for="countryOfBirth">Country of Birth</label>
+        <select id="countryOfBirth" name="dwfrm_profileInformationPreference_additionalInformation_countryOfBirth_countries_country" required></select></div>
+        <div class="field"><label for="language">Native Language</label>
+        <select id="language" name="dwfrm_profileInformationPreference_additionalInformation_nativeLanguage_languages_language" required></select></div>
+        <div class="field"><label for="countryOfCitizenship">Country of Citizenship</label>
+        <select id="countryOfCitizenship" name="dwfrm_profileInformationPreference_additionalInformation_countryOfCitizenship_countries_country" required></select></div>
+        <div class="field"><label for="countryCode">Phone Country Code</label>
+        <select id="countryCode" name="dwfrm_profileInformationPreference_communicationPreferences_phoneCountryCode_countryCode" required></select></div>
+        <div class="field"><label for="phone">Primary Phone</label>
+        <input type="tel" id="phone" name="dwfrm_profileInformationPreference_profile_customer_phone" required></div>
+      </div>
+    </section>
+    <div class="actions"><button class="primary" type="submit">Save Changes</button>
+      <button class="secondary" type="reset">Reset</button><span role="status" id="profileNotice"></span></div>
+  </form>
+</main>
+</body>
+</html>

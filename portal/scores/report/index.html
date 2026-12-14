@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; form-action 'none'; connect-src 'self'; base-uri 'none'">
+  <title>Test Taker Score Report | TOEFL iBT®</title>
+  <link rel="icon" href="/assets/af55dfe26.svg">
+  <link rel="stylesheet" href="/assets/aeb31c930.css">
+
+  <script src="/assets/aebe1d252.js"></script>
+  <script src="/assets/a89af2bcc.js"></script>
+  <script type="module" src="/assets/aba1c1f30.js"></script>
+</head>
+<body data-page="report" data-guard="1">
+
+<nav class="report-tools" aria-label="Score report">
+  <a href="/portal/scores/">← Back to My Scores</a>
+  <a class="download" id="download" download>Download PDF</a>
+</nav>
+<main>
+  <article class="sheet" aria-label="Page 1 of 2">
+    <header class="bar">
+      <div class="brand" aria-label="TOEFL iBT"></div>
+      <h1>Test Taker Score Report</h1>
+    </header>
+    <section class="person">
+      <div class="address">
+        <h2 data-field="reportName"></h2>
+        <p class="legend">Last (Family/Surname) Name, First (Given) Name Middle Name</p>
+        <p><b>Email:</b> <span data-field="email"></span></p>
+        <div class="post">
+          <p data-field="fullName"></p>
+          <p data-field="street"></p>
+          <p data-field="street2"></p>
+          <p><span data-field="city"></span> <span data-field="postal"></span></p>
+          <p data-field="country"></p>
+        </div>
+      </div>
+      <div class="facts">
+        <div>
+          <p><b>Test Date:</b> <span data-field="date"></span></p>
+          <p><b>Appointment #:</b> <span data-field="registration"></span></p>
+          <p><b>Native Language:</b> <span data-field="native_language"></span></p>
+          <p><b>Test Center Country:</b> <span data-field="centerCountry"></span></p>
+          <p><b>Test Center:</b> <span data-field="centerCode"></span> - <span data-field="center"></span></p>
+        </div>
+        <div>
+          <p><b>Gender:</b> <span data-field="gender"></span></p>
+          <p><b>Date of Birth:</b> <span data-field="dob"></span></p>
+          <p><b>Country of Birth:</b> <span data-field="birth_country"></span></p>
+        </div>
+      </div>
+      <div class="portrait">
+        <img id="photo" alt="Test taker" width="130" height="166">
+        <table class="recipients" aria-label="Score recipients">
+          <thead><tr><th>Institution<br>Code</th><th>Department<br>Code</th></tr></thead>
+          <tbody>
+            <tr><td>0000</td><td>99</td></tr>
+            <tr><td></td><td></td></tr>
+            <tr><td></td><td></td></tr>
+            <tr><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="bands">
+      <h2>Test Date: <span data-field="shortDate"></span></h2>
+      <div id="latest"></div>
+    </section>
+    <section class="bands best">
+      <h2><em>MyBest<sup>®</sup></em> Scores <span class="caption">Your highest section scores from all valid test dates, as of <span data-field="asOf"></span>.</span></h2>
+      <div id="personalBest"></div>
+    </section>
+    <section class="notes">
+      <div>
+        <h3>SECURITY IDENTIFICATION</h3>
+        <p><b>ID Type:</b> <span data-field="security"></span></p>
+        <p><b>ID No.:</b> <span data-field="number"></span></p>
+        <p><b>Issuing Country:</b> <span data-field="issuing"></span></p>
+      </div>
+      <div class="footnotes">
+        <p>A total score is not reported when one or more sections have not been administered. Expired scores are not included in <em>MyBest<sup>®</sup></em> calculations.</p>
+        <p>Section scores from tests taken before January 21, 2026, will be reported using the concordant 1–6 scale. For more information, please visit <a href="https://www.ets.org/toefl/ibt/scores/">TOEFL English Language Test | Accepted Worldwide</a>.</p>
+        <p class="report-code">27-33</p>
+      </div>
+    </section>
+    <p class="statement">THIS IS A PDF SCORE REPORT, DOWNLOADED AND PRINTED BY THE TEST TAKER.</p>
+    <footer><span>Copyright © 2026 by ETS. ETS, MYBEST, TOEFL and TOEFL iBT are registered trademarks of ETS in the United States and other countries. The Eight-Point logo is a trademark of ETS.</span><span>Page 1 of 2</span></footer>
+  </article>
+  <article class="sheet page-two" aria-label="Page 2 of 2">
+    <header class="page-head">
+      <div class="brand" aria-label="TOEFL iBT"></div>
+      <div class="head-right">
+        <p>For additional TOEFL iBT scoring details,<br>score ranges, and how to improve your<br>skills, visit <a href="https://www.ets.org/toefl/ibt/scores/">www.ets.org/toefl/ibt/scores</a></p>
+        <img class="qr" src="/assets/aedd9db20.png" alt="" width="64" height="64">
+      </div>
+    </header>
+    <div class="rule"></div>
+    <section class="cefr-block">
+      <h2><b>Comparison to CEFR</b> (Common European Framework Reference for Languages)</h2>
+      <table class="cefr-table">
+        <thead><tr><th>CEFR</th><th>iBT Total and Section Scores</th></tr></thead>
+        <tbody id="bandsTable"></tbody>
+      </table>
+    </section>
+    <section class="institution-block">
+      <h2>Institution Codes</h2>
+      <table class="institutions">
+        <thead><tr><th>Department</th><th>Where the Report was Sent</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">00</th><td>Admissions office for undergraduate study</td></tr>
+          <tr><th scope="row">01, 04-47, 43-98</th><td>Admissions office graduate study in the field other than management (business) or law according to the codes selected when you registered</td></tr>
+          <tr><th scope="row">02</th><td>Admissions office of a graduate school of management (business)</td></tr>
+          <tr><th scope="row">03</th><td>Admissions office of a graduate school of law</td></tr>
+          <tr><th scope="row">42</th><td>Admissions office of a school of medicine or nursing or licensing agency</td></tr>
+          <tr><th scope="row">99</th><td>Institution or agency that is not a college or university</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="important">
+      <p><b>IMPORTANT NOTE TO SCORE USERS:</b> This is a PDF score report, downloaded and printed by the test taker. Therefore, ETS cannot guarantee that it has not been altered. To verify the scores on this report, please contact the TOEFL<sup>®</sup> Score Verification Service at +1-800-257-9547 or +1-609-771-7100. Scores more than two years old cannot be reported or validated.</p>
+    </section>
+    <footer><span>Copyright © 2026 by ETS. ETS, MYBEST, TOEFL and TOEFL iBT are registered trademarks of ETS in the United States and other countries. The Eight-Point logo is a trademark of ETS.</span><span>Page 2 of 2</span></footer>
+  </article>
+</main>
+</body>
+</html>

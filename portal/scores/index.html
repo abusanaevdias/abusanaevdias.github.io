@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; form-action 'none'; connect-src 'self'; base-uri 'none'">
+  <title>My Scores | TOEFL iBT®</title>
+  <link rel="icon" href="/assets/af55dfe26.svg">
+  <link rel="stylesheet" href="/assets/a87ee945a.css">
+  <script src="/assets/aebe1d252.js"></script>
+  <script src="/assets/a89af2bcc.js"></script>
+  <script type="module" src="/assets/ad98026a9.js"></script>
+</head>
+<body data-page="scores" data-guard="1">
+<header id="header"></header>
+<main id="scores">
+ <h1>My Scores</h1>
+ <p class="info"><svg class="icon" aria-hidden="true"><use href="#info"/></svg><span>More information about <button class="link" type="button" data-open="scale">Understanding Your Scores</button></span></p>
+ <section class="report" aria-labelledby="testTitle">
+  <div class="heading"><h2 id="testTitle" aria-live="polite">Test Date</h2>
+   <button type="button" class="jump" data-go="history">View Score History <svg class="icon"><use href="#chev"/></svg></button>
+  </div>
+  <div id="latest"></div>
+  <section class="best" aria-labelledby="bestTitle">
+   <h2 id="bestTitle"><strong>MyBest<sup>®</sup> Scores</strong> Your highest section scores from all valid test dates, as of <span id="asOf"></span></h2>
+   <div id="personalBest"></div>
+  </section>
+  <div class="tools">
+    <button type="button" class="secondary" data-open="best"><span>About MyBest<sup>®</sup> Scores</span></button>
+    <button type="button" class="primary" data-open="details">View Score Details <svg class="icon"><use href="#forward"/></svg></button>
+  </div>
+ </section>
+ <details id="history">
+  <summary>Score History <svg class="icon"><use href="#chev"/></svg></summary>
+  <table class="h-table" aria-label="Score history"><thead><tr><th scope="col">Test Date</th><th scope="col">Test</th><th scope="col">Status</th><th scope="col">Overall Score</th><th scope="col">Results</th></tr></thead><tbody id="historyBody"></tbody></table>
+ </details>
+</main>
+</body>
+</html>
